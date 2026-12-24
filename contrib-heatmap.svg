@@ -382,7 +382,7 @@
 <rect class="d" x="766" y="48" width="11" height="11" rx="2" fill="#161b22" style="animation-delay:0.636s"><title>2026-12-21: activity level 0/4</title></rect>
 <rect class="d" x="766" y="62" width="11" height="11" rx="2" fill="#161b22" style="animation-delay:0.648s"><title>2026-12-22: activity level 0/4</title></rect>
 <rect class="d" x="766" y="76" width="11" height="11" rx="2" fill="#161b22" style="animation-delay:0.660s"><title>2026-12-23: activity level 0/4</title></rect>
-<rect class="d" x="766" y="90" width="11" height="11" rx="2" fill="#161b22" style="animation-delay:0.672s"><title>2026-12-24: activity level 0/4</title></rect>
+<rect class="d" x="766" y="90" width="11" height="11" rx="2" fill="#006d32" style="animation-delay:0.672s"><title>2026-12-24: activity level 2/4</title></rect>
 <rect class="d" x="766" y="104" width="11" height="11" rx="2" fill="#161b22" style="animation-delay:0.684s"><title>2026-12-25: activity level 0/4</title></rect>
 <rect class="d" x="766" y="118" width="11" height="11" rx="2" fill="#161b22" style="animation-delay:0.696s"><title>2026-12-26: activity level 0/4</title></rect>
 <text x="8" y="57" fill="#8b949e" font-size="9" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace">Mon</text>
